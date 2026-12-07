@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+modelo.pkl
+
+# Fotos personales de entrenamiento (cada uno captura las suyas)
+dataset/
